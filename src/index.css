@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-slate-900/80 backdrop-blur-md border border-slate-800 rounded-2xl shadow-xl;
+  }
+  
+  .neon-text-blue {
+    @apply text-blue-400 drop-shadow-[0_0_8px_rgba(96,165,250,0.5)];
+  }
+  
+  .neon-text-purple {
+    @apply text-purple-400 drop-shadow-[0_0_8px_rgba(192,132,252,0.5)];
+  }
+  
+  .neon-border {
+    @apply border-transparent bg-clip-padding relative before:absolute before:inset-0 before:-z-10 before:-m-[1px] before:rounded-[inherit] before:bg-gradient-to-r before:from-blue-500 before:to-purple-600;
+  }
+}
+
+/* Custom Scrollbar for a more premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a; 
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155; 
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569; 
+}
